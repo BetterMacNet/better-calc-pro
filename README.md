@@ -6,7 +6,7 @@ English · [简体中文](README.zh-CN.md)
 
 A native macOS calculator that keeps the whole calculation on screen.
 
-Better Calc Pro puts a line-by-line worksheet, basic, scientific, and programmer keypads, unit and currency conversion, and a formula library into one app — plus a compact calculator you can pin above your other windows. Free on the Mac App Store, with no in-app purchases.
+Better Calc Pro puts a line-by-line worksheet, basic, scientific, and programmer keypads, unit and currency conversion, and a formula library into one app — plus Quick Calculate from the menu bar and a compact calculator you can pin above your other windows. Free on the Mac App Store, with no in-app purchases.
 
 ## Download
 
