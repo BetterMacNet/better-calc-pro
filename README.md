@@ -18,8 +18,8 @@ Better Calc Pro puts a line-by-line worksheet, basic, scientific, and programmer
     </td>
     <td>
       <a href="https://apps.apple.com/app/id6808671381"><img src="assets/mas-badge-en.svg" alt="Download on the Mac App Store" height="28"></a>
-      <p><b>Free</b> · no in-app purchases · no subscription · no account</p>
-      <p>macOS 15 or later · Apple silicon and Intel</p>
+      <p><b>Free</b> · macOS v1.2.4 &amp; iOS/iPadOS v1.0.0 · no in-app purchases · no subscription · no account</p>
+      <p>macOS 15 or later (Apple silicon &amp; Intel) · iOS / iPadOS 26 or later</p>
       <p>Using <a href="https://github.com/mas-cli/mas">mas</a>? <code>mas install 6808671381</code></p>
     </td>
   </tr>
@@ -45,7 +45,8 @@ Better Calc Pro puts a line-by-line worksheet, basic, scientific, and programmer
 - **Formula library** — 23 built-in formulas for finance, tax, date and time, health, and programming, plus your own.
 - **Command palette** — `⌘K` reaches every page, action, and mode from the keyboard.
 - **Quick Calculate** — Drops down from the menu bar or `⌥⌘K`: type, press Return, and the result is copied.
-- **Compact and pinned** — Shrink to a display and keypad (`⌥⌘U`), pin it on top (`⌥⌘P`), and paste arithmetic from the clipboard while it floats.
+- **Compact and pinned** — Shrink to a display and keypad (`⌥⌘U`), pin it on top (`⌥⌘P`) with click-through translucency when unfocused, and paste arithmetic from the clipboard while it floats.
+- **macOS 1.2.4 keyboard & formula upgrades** — Type function names directly on the Calculator keypad, undo an `Esc` clear with `⌘Z`, press `⌘C` to copy the current result when no text is selected, and fill formula parameters inline in the inspector before inserting into a worksheet.
 
 ## Screenshots
 
@@ -62,9 +63,8 @@ Better Calc Pro puts a line-by-line worksheet, basic, scientific, and programmer
 | ![Command palette listing worksheet, mode, and tool actions with shortcuts](screenshots/en/07-command-palette.webp) | ![Quick Calculate panel showing 120*15% = 18](screenshots/en/08-quick-calculate.webp) |
 | **Command Palette** — one search field over every page, action, and mode | **Quick Calculate** — type, press Return, and the result is copied as the panel closes |
 
-![Settings window with layout, default page, calculation mode, precision, and currency options](screenshots/en/09-settings.webp)
-
-**Settings** — precision, default page, natural-language mode, exchange-rate refresh, and hotkey recording
+| ![Settings window with layout, default page, calculation mode, precision, and currency options](screenshots/en/09-settings.webp) | ![Compact calculator pinned on top with translucent click-through behavior when unfocused](screenshots/en/10-compact-pinned.webp) |
+| **Settings** — precision, default page, natural-language mode, exchange-rate refresh, and hotkey recording | **Compact & pinned** — shrink (`⌥⌘U`) and float on top (`⌥⌘P`) without blocking documents underneath |
 
 ## Privacy
 
@@ -75,10 +75,14 @@ Better Calc Pro is local by default. There is no account, no analytics, no ads, 
 - The clipboard is read only while the compact calculator is pinned on top, and only the arithmetic part of the copied text is used.
 - The app requests no system permissions.
 
-## Links
+## Usage guides & links
 
-- [Mac App Store](https://apps.apple.com/app/id6808671381)
+- [App Store](https://apps.apple.com/app/id6808671381)
 - [Product page](https://bettermac.net/en/products/better-calc/)
+- [Quick start guide](https://bettermac.net/en/products/better-calc/quick-start/)
+- [Worksheet & variables](https://bettermac.net/en/products/better-calc/worksheet-and-variables/)
+- [Unit/currency conversion & formulas](https://bettermac.net/en/products/better-calc/convert-and-formulas/)
+- [Compact pinned window & Quick Calculate](https://bettermac.net/en/products/better-calc/compact-pinned-and-quick-calculate/)
 - [Support center](https://bettermac.net/en/support/?product=better-calc)
 - [Contact us](https://bettermac.net/en/contact/?product=better-calc)
 - [Privacy Policy](https://bettermac.net/en/privacy/)
@@ -87,9 +91,9 @@ Better Calc Pro is local by default. There is no account, no analytics, no ads, 
 
 ## Requirements
 
-- macOS 15.0 (Sequoia) or later
+- macOS 15.0 (Sequoia) or later (v1.2.4) · iOS / iPadOS 26.0 or later (v1.0.0)
 - Universal — Apple silicon and Intel
-- Interface languages: English and Simplified Chinese
+- Interface languages: English, Simplified Chinese, Japanese, and Korean
 
 ## License
 

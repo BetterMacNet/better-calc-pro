@@ -18,8 +18,8 @@ Better Calc Pro 把多行工作纸、基础 / 科学 / 程序员三套键盘、�
     </td>
     <td>
       <a href="https://apps.apple.com/app/id6808671381"><img src="assets/mas-badge-zh.svg" alt="前往 Mac App Store 下载" height="28"></a>
-      <p><b>免费</b> · 无内购 · 无订阅 · 无需账号</p>
-      <p>macOS 15 或更高版本 · 支持 Apple 芯片与 Intel</p>
+      <p><b>免费</b> · macOS v1.2.4 &amp; iOS/iPadOS v1.0.0 · 无内购 · 无订阅 · 无需账号</p>
+      <p>macOS 15 或更高版本（Apple 芯片与 Intel）· iOS / iPadOS 26 或更高版本</p>
       <p>使用 <a href="https://github.com/mas-cli/mas">mas</a>？<code>mas install 6808671381</code></p>
     </td>
   </tr>
@@ -45,7 +45,8 @@ Better Calc Pro 把多行工作纸、基础 / 科学 / 程序员三套键盘、�
 - **公式库** — 财务、税费、时间日期、健康、程序员等分类内置 23 条公式，也可以自建。
 - **命令面板** — `⌘K` 用键盘到达任何页面、操作与模式。
 - **Quick Calculate** — 从菜单栏或 `⌥⌘K` 唤出：输入、回车，结果已复制。
-- **紧凑与置顶** — 缩成显示卡加键盘（`⌥⌘U`），置顶在其他应用之上（`⌥⌘P`），置顶期间可接入剪贴板里的算式。
+- **紧凑与置顶** — 缩成显示卡加键盘（`⌥⌘U`），置顶在其他应用之上（`⌥⌘P`），失焦自动半透明且点击穿透，置顶期间可接入剪贴板里的算式。
+- **macOS 1.2.4 键盘与公式增强** — 计算器页面支持直接用键盘键入函数名，`Esc` 清空后支持 `⌘Z` 撤销，无选中文本时按 `⌘C` 直接复制结果；公式库支持在检查器直接填写参数值后一键插入工作纸。
 
 ## 截图
 
@@ -62,9 +63,8 @@ Better Calc Pro 把多行工作纸、基础 / 科学 / 程序员三套键盘、�
 | ![命令面板：工作纸、模式切换与工具操作及对应快捷键](screenshots/zh-CN/07-command-palette.webp) | ![Quick Calculate 面板：120*15% = 18](screenshots/zh-CN/08-quick-calculate.webp) |
 | **命令面板** — 一个搜索框到达任何页面、操作与模式 | **Quick Calculate** — 输入回车，结果复制后面板关闭 |
 
-![设置窗口：界面模式、默认页面、计算模式、精度与货币选项](screenshots/zh-CN/09-settings.webp)
-
-**设置** — 精度、默认页面、自然语言模式、汇率更新频率、快捷键录制
+| ![设置窗口：界面模式、默认页面、计算模式、精度与货币选项](screenshots/zh-CN/09-settings.webp) | ![紧凑置顶计算器：失焦自动半透明且允许点击穿透，不遮挡下方窗口](screenshots/zh-CN/10-compact-pinned.webp) |
+| **设置** — 精度、默认页面、自然语言模式、汇率更新频率、快捷键录制 | **紧凑置顶** — 缩成小窗（`⌥⌘U`）并置顶悬浮（`⌥⌘P`），不遮挡下方报表与文档 |
 
 ## 隐私
 
@@ -75,10 +75,14 @@ Better Calc Pro 默认只在本机工作：不用注册登录，没有统计、�
 - 只有紧凑计算器处于置顶状态时才读取剪贴板，并且只取其中的算式部分。
 - 应用不申请任何系统权限。
 
-## 链接
+## 使用指南与链接
 
-- [Mac App Store](https://apps.apple.com/app/id6808671381)
+- [App Store](https://apps.apple.com/app/id6808671381)
 - [产品页](https://bettermac.net/products/better-calc/)
+- [快速开始指南](https://bettermac.net/products/better-calc/quick-start/)
+- [工作纸与变量](https://bettermac.net/products/better-calc/worksheet-and-variables/)
+- [单位/汇率换算与公式库](https://bettermac.net/products/better-calc/convert-and-formulas/)
+- [紧凑置顶小窗与 Quick Calculate](https://bettermac.net/products/better-calc/compact-pinned-and-quick-calculate/)
 - [支持中心](https://bettermac.net/support/?product=better-calc)
 - [联系我们](https://bettermac.net/contact/?product=better-calc)
 - [隐私政策](https://bettermac.net/privacy/)
@@ -87,9 +91,9 @@ Better Calc Pro 默认只在本机工作：不用注册登录，没有统计、�
 
 ## 系统要求
 
-- macOS 15.0（Sequoia）或更高版本
+- macOS 15.0（Sequoia）或更高版本（v1.2.4）· iOS / iPadOS 26.0 或更高版本（v1.0.0）
 - 通用二进制，支持 Apple 芯片与 Intel
-- 界面语言：简体中文与英文
+- 界面语言：简体中文、英文、日文与韩文
 
 ## 许可
 
